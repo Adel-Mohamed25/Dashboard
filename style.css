@@ -1,0 +1,170 @@
+*{
+          padding: 0px;
+          margin: 0px;
+          color: white;
+          font-family: sans-serif;
+}
+
+body{
+          background: #001;
+          display: flex;
+}
+
+.profile{
+          display: flex;
+          align-items: center;
+          gap: 30px;
+          margin-bottom: 30px;
+}
+
+.profile h2{
+          font-size: 20px;
+          text-transform: capitalize;
+}
+
+.img-box{
+          width: 50px;
+          height: 50px;
+          border-radius: 50%;
+          overflow: hidden;
+          border: 3px solid white;
+          flex-shrink: 0; 
+}
+
+.img-box img{
+          width: 100%; 
+}
+
+.menu{
+          background: #123;
+          display: flex;
+          width: 60px;
+          height: 100vh;
+          padding: 20px;
+          overflow: hidden;
+          transition: .5s;
+          position: fixed;
+          top: 0;
+          left: 0;
+          bottom: 0;
+}
+
+.menu:hover{
+          width: 260px;
+}
+
+.menu:hover ~ .content{
+          margin-left: 310px;
+          transition: margin .3s ease;
+}
+ul{
+          list-style: none;
+          position: relative;
+          height: 95%;
+}
+
+ul li a{
+          display: flex;
+          padding: 10px;
+          margin: 10px 0;
+          border-radius: 8px;
+          align-items: center;
+          gap: 40px;
+          text-decoration: none;
+          transform: .5s;
+}
+
+ul li a:hover, .active, .box:hover, td:hover{
+          background: #ffffff55;
+}
+
+.log-out{
+          position: absolute;
+          bottom: 0;
+          width: 100%;
+}
+
+.log-out a{
+          background: red;
+}
+
+ul li a i{
+          font-size: 30px;
+}
+
+.content{
+          margin-left: 110px;
+          width: 100%;
+          margin-right: 10px;
+}
+
+.title-info{
+          background-color: #0481ff;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 10px;
+          border-radius: 8px;
+          margin: 10px 0;
+}
+
+.data-info{
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 10px;
+}
+
+.box{
+          background: #123;
+          display: flex;
+          height: 150px;
+          flex-basis: 150px;
+          flex-grow: 1;
+          border-radius: 8px;
+          justify-content: space-around; 
+          align-items: center;
+}
+
+.box i{
+          font-size: 40px;
+}
+
+.box .data{
+          text-align: center;     
+}
+
+.box .data span{
+          font-size: 30px;
+}
+
+table{
+          width: 100%;
+          text-align: center;
+          border-spacing: 8px;
+}
+
+th, td{
+          background: #123;
+          height: 40px;
+          border-radius: 8px;
+}
+
+th{
+          background-color: #0481ff;
+}
+
+.price, .count{
+          padding: 6px;
+          border-radius: 8px;
+}
+
+.price{
+          background-color: green;
+}
+
+.count{
+          background-color: yellow;  
+          color: black; 
+}
